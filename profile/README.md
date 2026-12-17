@@ -20,10 +20,12 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OrynDesign/.github/main/profile/assets/overview-dark.svg">
-    <img src="https://raw.githubusercontent.com/OrynDesign/.github/main/profile/assets/overview-light.svg" alt="From lines of code to physical objects: software, hardware, engineering. Next release: Solidify, coming soon." width="100%">
-  </picture>
+  <a href="https://github.com/OrynDesign/solidify">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OrynDesign/.github/main/profile/assets/overview-dark.svg">
+      <img src="https://raw.githubusercontent.com/OrynDesign/.github/main/profile/assets/overview-light.svg" alt="From lines of code to physical objects: software, hardware, engineering. Latest release: Solidify, now available." width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">

@@ -13,7 +13,7 @@ Adopted on 2026-11-17. A cyan that flows into a blue.
 | Secondary accent | Ocean Blue | `#3A63FF` | far end of the flow lines, glow and bottom bars (cyan to blue gradient) |
 | Highlight (dark theme) | Ocean Mist | `#98E2FF` | top of the accent text gradient. Derived: Ocean Cyan mixed 55% with white |
 | Line on light | Deep Cyan | `#1495C7` | thin lines and borders on white. Derived: Ocean Cyan darkened to 3.4:1 contrast on white |
-| Accent text on light | Ocean Ink | `#117EA8` | small labels such as "01" and "NEXT RELEASE" on white. 4.6:1 contrast |
+| Accent text on light | Ocean Ink | `#117EA8` | small labels such as "01" and "LATEST RELEASE" on white. 4.6:1 contrast |
 | Text on accent fills | Ink | `#0A0A09` | text on Ocean Cyan surfaces (pills, highlighter). 9.4:1 contrast |
 
 On light backgrounds never use Ocean Cyan for thin lines or small text: it has only 2.1:1 contrast on white. Use the deep values above, or a solid cyan surface with Ink text.
@@ -36,6 +36,10 @@ The dark neutrals are greys mixed with a small share of Ocean Cyan (1% to 7% dep
 
 White interlocking knot on a black rounded square. It is never recoloured.
 
+File: `brand/oryndesign/oryndesign-mark.svg`, a vector tracing of the original artwork (it matches the source image at 99.9% on the tile and 99.2% on the knot). It adds the tile border below, which the original image does not have, and the knot has a very light white to grey gradient.
+
+File: `brand/oryndesign/LogoDraft.svg`, an earlier black-only draft of the knot (no tile), added unchanged from the original file. It is a different drawing from the knot in the mark above: thinner bands and wider openings at the crossings. Its artboard is landscape (1697 x 927 pt) with the knot small in the middle.
+
 | Part | Colour |
 |---|---|
 | Tile | radial sheen from `#5E5F61` through `#2A2B2D` and `#0A0A0A` to `#050505` |
@@ -55,6 +59,8 @@ An S made of straight bars and two semicircles, with a uniform stroke and flat e
 | Solid S | gradient `#98E2FF` to `#1ABFFF` to `#3A63FF` |
 | Mesh behind | Ocean Cyan at 20% fill with Ocean Mist `#98E2FF` lines |
 | Wordmark | Inter 600, tracking -0.03 em, the two i-dots replaced by Ocean diamonds |
+
+On the organisation page it has the right-hand card of the overview block. Before the release the card read "NEXT RELEASE" with an outlined pill ("COMING SOON", pulsing-dot style). Since the release (2026-12-17, v0.1.0) it reads "LATEST RELEASE" with a solid Ocean Cyan pill, black check mark and "AVAILABLE NOW", and the block links to `github.com/OrynDesign/solidify`. Both the label and the pill use Inter 600 with wide tracking.
 
 ## Type
 
